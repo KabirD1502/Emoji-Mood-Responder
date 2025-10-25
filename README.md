@@ -60,7 +60,7 @@ How are you feeling? Thaks
   - `colorama` → for colorful text output  
 
 
-## 🪶 Installation (Optional)
+## Installation (Optional)
 
 If you want to use emojis and colors, install the extra modules using:
 
@@ -69,6 +69,7 @@ pip install emoji colorama
 
 ## To run the project 
 python emoji_mood_responder.py"
+
 
 
 
